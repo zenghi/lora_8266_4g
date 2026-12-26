@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="482" viewBox="0 0 1120 482" role="img" aria-labelledby="title desc">
+<title id="title">QC1278 · PUSH_ACK and PULL_ACK</title>
+<desc id="desc">Three matched PUSH_ACK replies out of four give 75%. A single PULL_ACK increments the status counter to one. A watchdog read before the report clears it to zero.</desc>
+<rect width="1120" height="482" rx="16" fill="#0a121a"/>
+<g font-family="DejaVu Sans Mono,Consolas,monospace">
+<text x="36" y="46" font-size="25" text-anchor="start" fill="#e5eff5">QC1278  /  ACK</text>
+<text x="1080" y="46" font-size="19" text-anchor="end" fill="#a9c0cf">37874d2  ·  synthetic window</text>
+<path d="M36 70H1084M554 100V445" fill="none" stroke="#304553" stroke-linecap="round" stroke-width="2"/>
+<text x="36" y="118" font-size="22" text-anchor="start" fill="#a5bfff">PUSH_DATA</text>
+<text x="272" y="118" font-size="22" text-anchor="start" fill="#5ce5ce">PUSH_ACK</text>
+<text x="592" y="118" font-size="22" text-anchor="start" fill="#a5bfff">PULL_ACK</text>
+<text x="1083" y="118" font-size="22" text-anchor="end" fill="#ffb979">stat.ackr</text>
+<rect x="36" y="140" width="172" height="44" rx="7" fill="#112437" stroke="#305374"/>
+<text x="122" y="170" font-size="22" text-anchor="middle" fill="#a5bfff">10 01</text>
+<path d="M215 162H259" fill="none" stroke="#5ce5ce" stroke-linecap="round" stroke-width="2"/>
+<rect x="270" y="140" width="226" height="44" rx="7" fill="#0e2a2a" stroke="#275e58"/>
+<text x="383" y="170" font-size="21" text-anchor="middle" fill="#5ce5ce">10 01  OK</text>
+<rect x="36" y="198" width="172" height="44" rx="7" fill="#112437" stroke="#305374"/>
+<text x="122" y="228" font-size="22" text-anchor="middle" fill="#a5bfff">10 02</text>
+<path d="M215 220H259" fill="none" stroke="#5ce5ce" stroke-linecap="round" stroke-width="2"/>
+<rect x="270" y="198" width="226" height="44" rx="7" fill="#0e2a2a" stroke="#275e58"/>
+<text x="383" y="228" font-size="21" text-anchor="middle" fill="#5ce5ce">10 02  OK</text>
+<rect x="36" y="256" width="172" height="44" rx="7" fill="#112437" stroke="#305374"/>
+<text x="122" y="286" font-size="22" text-anchor="middle" fill="#a5bfff">10 03</text>
+<path d="M215 278H259" fill="none" stroke="#5ce5ce" stroke-linecap="round" stroke-width="2"/>
+<rect x="270" y="256" width="226" height="44" rx="7" fill="#0e2a2a" stroke="#275e58"/>
+<text x="383" y="286" font-size="21" text-anchor="middle" fill="#5ce5ce">10 03  OK</text>
+<rect x="36" y="314" width="172" height="44" rx="7" fill="#112437" stroke="#305374"/>
+<text x="122" y="344" font-size="22" text-anchor="middle" fill="#a5bfff">10 04</text>
+<path d="M215 336H259" fill="none" stroke="#a9c0cf" stroke-linecap="round" stroke-width="2"/>
+<rect x="270" y="314" width="226" height="44" rx="7" fill="#34261e" stroke="#624730"/>
+<text x="383" y="344" font-size="21" text-anchor="middle" fill="#ffb979">missing</text>
+<text x="36" y="422" font-size="22" text-anchor="start" fill="#a9c0cf">3 / 4 matched</text>
+<text x="496" y="427" font-size="42" text-anchor="end" fill="#5ce5ce">75%</text>
+<rect x="592" y="140" width="490" height="44" rx="7" fill="#142338" stroke="#34506c"/>
+<text x="612" y="170" font-size="22" text-anchor="start" fill="#a5bfff">20 01</text>
+<text x="1062" y="170" font-size="22" text-anchor="end" fill="#a5bfff">counter  0 → 1</text>
+<text x="592" y="232" font-size="22" text-anchor="start" fill="#e5eff5">Report reads first</text>
+<text x="592" y="266" font-size="19" text-anchor="start" fill="#a9c0cf">Read 1, then clear</text>
+<text x="1082" y="260" font-size="40" text-anchor="end" fill="#ffb979">1.0</text>
+<path d="M592 295H1082" fill="none" stroke="#304553" stroke-linecap="round" stroke-width="2"/>
+<text x="592" y="341" font-size="22" text-anchor="start" fill="#e5eff5">Watchdog reads first</text>
+<text x="592" y="375" font-size="19" text-anchor="start" fill="#a9c0cf">Clear before report</text>
+<text x="1082" y="366" font-size="40" text-anchor="end" fill="#ffb979">0.0</text>
+<text x="592" y="429" font-size="19" text-anchor="start" fill="#a9c0cf">No further ACK between reads</text>
+</g></svg>

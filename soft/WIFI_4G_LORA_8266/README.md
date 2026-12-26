@@ -5,6 +5,8 @@
 
 [核对 QC1278 上行数据的字节数](rxpk-size.zh-CN.md) · [Check QC1278 uplink lengths](rxpk-size.en.md)
 
+[用九行日志核对 QC1278 上行确认率](ackr.zh-CN.md) · [Check QC1278 uplink acknowledgments](ackr.en.md)
+
 # License
 
 The source files of the gateway sketch in this repository is made available under the MIT

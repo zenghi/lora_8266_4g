@@ -5,6 +5,8 @@
 
 [核对 QC1278 上行数据的字节数](soft/WIFI_4G_LORA_8266/rxpk-size.zh-CN.md) · [Check QC1278 uplink lengths](soft/WIFI_4G_LORA_8266/rxpk-size.en.md)
 
+[用九行日志核对 QC1278 上行确认率](soft/WIFI_4G_LORA_8266/ackr.zh-CN.md) · [Check QC1278 uplink acknowledgments](soft/WIFI_4G_LORA_8266/ackr.en.md)
+
 # License
 The source files of the gateway sketch in this repository is made available under the MIT
 license. The libraries included in this repository are included for convenience only and all have their own license, 
