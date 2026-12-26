@@ -7,6 +7,8 @@
 
 [用九行日志核对 QC1278 上行确认率](soft/WIFI_4G_LORA_8266/ackr.zh-CN.md) · [Check QC1278 uplink acknowledgments](soft/WIFI_4G_LORA_8266/ackr.en.md)
 
+[核对底板 LED 贴片表的旋转角与焊盘坐标](hardware/led-placement.md) · [Check LED placement angles](hardware/led-placement.md#english-summary)
+
 # License
 The source files of the gateway sketch in this repository is made available under the MIT
 license. The libraries included in this repository are included for convenience only and all have their own license, 
