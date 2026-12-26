@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 482" width="1120" height="482" role="img" aria-labelledby="title desc">
+<title id="title">QC1278 · RX and rxpk.freq</title>
+<desc id="desc">The receiver reads MYFREQ. The uplink builder uses a separate literal. At 478125000 Hz the nominal frequency is exact and the report is 25000 Hz lower.</desc>
+<rect x="0" width="1120" height="482" fill="#0b131d" rx="20"/>
+<g font-family="DejaVu Sans Mono, monospace">
+<text x="46" y="58" font-size="25" fill="#dceafb" font-weight="bold">QC1278  /  72806bd</text>
+<text x="1074" y="58" font-size="24" fill="#aec3da" text-anchor="end">32 MHz  ·  FRF step 61.03515625 Hz</text>
+<path d="M44 85H1076M560 115V365M44 389H1076" stroke="#344555" stroke-width="2"/>
+<g fill="#5cf3d6" font-size="26" font-weight="bold">
+<text x="48" y="140">RX   /   MYFREQ</text>
+<text x="48" y="204" font-size="43" fill="#f2f8ff">478125000 Hz</text>
+<text x="48" y="273" fill="#b8cada">setFreq  ·  77 88 00</text>
+<text x="48" y="344" font-size="41">478.125000 MHz</text></g>
+<g fill="#ffc188" font-size="26" font-weight="bold">
+<text x="604" y="140">JSON   /   rxpk[].freq</text>
+<text x="604" y="204" font-size="43" fill="#f2f8ff">478100000 Hz</text>
+<text x="604" y="273" fill="#b8cada">get_freq(4781, ...)</text>
+<text x="604" y="344" font-size="41">478.100000 MHz</text></g>
+<text x="560" y="447" text-anchor="middle" font-size="29" fill="#f6f9fc">rxpk.freq − MYFREQ   =   −25 000 Hz</text>
+</g></svg>

@@ -7,6 +7,8 @@
 
 [用九行日志核对 QC1278 上行确认率](ackr.zh-CN.md) · [Check QC1278 uplink acknowledgments](ackr.en.md)
 
+[用 QCCOM 核对 QC1278 接收频率与上报值](rxpk-frequency.zh-CN.md) · [Trace the QC1278 uplink frequency](rxpk-frequency.en.md)
+
 # License
 
 The source files of the gateway sketch in this repository is made available under the MIT

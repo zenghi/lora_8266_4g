@@ -9,6 +9,8 @@
 
 [核对底板 LED 贴片表的旋转角与焊盘坐标](hardware/led-placement.md) · [Check LED placement angles](hardware/led-placement.md#english-summary)
 
+[用 QCCOM 核对 QC1278 接收频率与上报值](soft/WIFI_4G_LORA_8266/rxpk-frequency.zh-CN.md) · [Trace the QC1278 uplink frequency](soft/WIFI_4G_LORA_8266/rxpk-frequency.en.md)
+
 # License
 The source files of the gateway sketch in this repository is made available under the MIT
 license. The libraries included in this repository are included for convenience only and all have their own license, 
