@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="434" viewBox="0 0 1100 434" role="img" aria-labelledby="title desc">
+<title id="title">QC1278 · rxpk.data / rxpk.size</title>
+<desc id="desc">Three eight-character Base64 values with two, one and zero padding characters decode to four, five and six bytes, respectively.</desc>
+<rect width="1100" height="434" rx="24" fill="#0b121a"/>
+<g font-family="DejaVu Sans Mono,Consolas,monospace" text-anchor="middle">
+<text x="195" y="52" font-size="25" fill="#f4f8ff">rxpk.data</text>
+<text x="665" y="52" font-size="25" fill="#dbe9f4">HEX</text>
+<text x="973" y="52" font-size="25" fill="#f4f8ff">rxpk.size</text>
+<rect x="34" y="83" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="51.5" y="122" font-size="26" fill="#deebff">A</text>
+<rect x="74" y="83" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="91.5" y="122" font-size="26" fill="#deebff">A</text>
+<rect x="114" y="83" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="131.5" y="122" font-size="26" fill="#deebff">E</text>
+<rect x="154" y="83" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="171.5" y="122" font-size="26" fill="#deebff">C</text>
+<rect x="202" y="83" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="219.5" y="122" font-size="26" fill="#deebff">A</text>
+<rect x="242" y="83" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="259.5" y="122" font-size="26" fill="#deebff">w</text>
+<rect x="282" y="83" width="35" height="60" rx="7" fill="#43301e"/>
+<text x="299.5" y="122" font-size="26" fill="#ffd08a">=</text>
+<rect x="322" y="83" width="35" height="60" rx="7" fill="#43301e"/>
+<text x="339.5" y="122" font-size="26" fill="#ffd08a">=</text>
+<rect x="476" y="83" width="56" height="60" rx="7" fill="#103832"/>
+<text x="504.0" y="122" font-size="26" fill="#76f5db">00</text>
+<rect x="538" y="83" width="56" height="60" rx="7" fill="#103832"/>
+<text x="566.0" y="122" font-size="26" fill="#76f5db">01</text>
+<rect x="600" y="83" width="56" height="60" rx="7" fill="#103832"/>
+<text x="628.0" y="122" font-size="26" fill="#76f5db">02</text>
+<rect x="670" y="83" width="56" height="60" rx="7" fill="#103832"/>
+<text x="698.0" y="122" font-size="26" fill="#76f5db">03</text>
+<rect x="732" y="83" width="56" height="60" rx="7" fill="#101a23"/>
+<text x="760.0" y="122" font-size="26" fill="#617486">–</text>
+<rect x="794" y="83" width="56" height="60" rx="7" fill="#101a23"/>
+<text x="822.0" y="122" font-size="26" fill="#617486">–</text>
+<path d="M385 113h65m-10 -10 10 10-10 10M868 113h45" stroke="#748c9c" stroke-width="2" fill="none"/>
+<text x="975" y="123" font-size="31" fill="#76f5db">4 B</text>
+<rect x="34" y="169" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="51.5" y="208" font-size="26" fill="#deebff">A</text>
+<rect x="74" y="169" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="91.5" y="208" font-size="26" fill="#deebff">A</text>
+<rect x="114" y="169" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="131.5" y="208" font-size="26" fill="#deebff">E</text>
+<rect x="154" y="169" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="171.5" y="208" font-size="26" fill="#deebff">C</text>
+<rect x="202" y="169" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="219.5" y="208" font-size="26" fill="#deebff">A</text>
+<rect x="242" y="169" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="259.5" y="208" font-size="26" fill="#deebff">w</text>
+<rect x="282" y="169" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="299.5" y="208" font-size="26" fill="#deebff">Q</text>
+<rect x="322" y="169" width="35" height="60" rx="7" fill="#43301e"/>
+<text x="339.5" y="208" font-size="26" fill="#ffd08a">=</text>
+<rect x="476" y="169" width="56" height="60" rx="7" fill="#103832"/>
+<text x="504.0" y="208" font-size="26" fill="#76f5db">00</text>
+<rect x="538" y="169" width="56" height="60" rx="7" fill="#103832"/>
+<text x="566.0" y="208" font-size="26" fill="#76f5db">01</text>
+<rect x="600" y="169" width="56" height="60" rx="7" fill="#103832"/>
+<text x="628.0" y="208" font-size="26" fill="#76f5db">02</text>
+<rect x="670" y="169" width="56" height="60" rx="7" fill="#103832"/>
+<text x="698.0" y="208" font-size="26" fill="#76f5db">03</text>
+<rect x="732" y="169" width="56" height="60" rx="7" fill="#103832"/>
+<text x="760.0" y="208" font-size="26" fill="#76f5db">04</text>
+<rect x="794" y="169" width="56" height="60" rx="7" fill="#101a23"/>
+<text x="822.0" y="208" font-size="26" fill="#617486">–</text>
+<path d="M385 199h65m-10 -10 10 10-10 10M868 199h45" stroke="#748c9c" stroke-width="2" fill="none"/>
+<text x="975" y="209" font-size="31" fill="#76f5db">5 B</text>
+<rect x="34" y="255" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="51.5" y="294" font-size="26" fill="#deebff">A</text>
+<rect x="74" y="255" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="91.5" y="294" font-size="26" fill="#deebff">A</text>
+<rect x="114" y="255" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="131.5" y="294" font-size="26" fill="#deebff">E</text>
+<rect x="154" y="255" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="171.5" y="294" font-size="26" fill="#deebff">C</text>
+<rect x="202" y="255" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="219.5" y="294" font-size="26" fill="#deebff">A</text>
+<rect x="242" y="255" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="259.5" y="294" font-size="26" fill="#deebff">w</text>
+<rect x="282" y="255" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="299.5" y="294" font-size="26" fill="#deebff">Q</text>
+<rect x="322" y="255" width="35" height="60" rx="7" fill="#1d3043"/>
+<text x="339.5" y="294" font-size="26" fill="#deebff">F</text>
+<rect x="476" y="255" width="56" height="60" rx="7" fill="#103832"/>
+<text x="504.0" y="294" font-size="26" fill="#76f5db">00</text>
+<rect x="538" y="255" width="56" height="60" rx="7" fill="#103832"/>
+<text x="566.0" y="294" font-size="26" fill="#76f5db">01</text>
+<rect x="600" y="255" width="56" height="60" rx="7" fill="#103832"/>
+<text x="628.0" y="294" font-size="26" fill="#76f5db">02</text>
+<rect x="670" y="255" width="56" height="60" rx="7" fill="#103832"/>
+<text x="698.0" y="294" font-size="26" fill="#76f5db">03</text>
+<rect x="732" y="255" width="56" height="60" rx="7" fill="#103832"/>
+<text x="760.0" y="294" font-size="26" fill="#76f5db">04</text>
+<rect x="794" y="255" width="56" height="60" rx="7" fill="#103832"/>
+<text x="822.0" y="294" font-size="26" fill="#76f5db">05</text>
+<path d="M385 285h65m-10 -10 10 10-10 10M868 285h45" stroke="#748c9c" stroke-width="2" fill="none"/>
+<text x="975" y="295" font-size="31" fill="#76f5db">6 B</text>
+<path d="M34 349H1066" stroke="#2b3a47"/>
+<text x="550" y="401" font-size="24" fill="#bbcddc">8 / 4 × 3 − padding = bytes</text>
+</g></svg>
