@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="475" viewBox="0 0 1080 475" role="img" aria-labelledby="name note">
+  <title id="name">QC1278 · One register byte, three readings</title>
+  <desc id="note">Both reads of 0x19 return FF. The uplink uses minus one. The SNR scale gives minus one quarter of a dB. The integer RSSI correction is zero.</desc>
+  <rect width="1080" height="475" fill="#0b1620" rx="20"/>
+  <g font-family="ui-monospace, 'DejaVu Sans Mono', monospace" fill="#f5fafc">
+    <text x="40" y="57" font-size="24" font-weight="bold" fill="#93aebe">QC1278  /  RX</text>
+    <text x="1040" y="57" font-size="24" text-anchor="end" fill="#93aebe">0x19 = FF  ·  0x1A = 40</text>
+    <path d="M40 85H1040" stroke="#335365" stroke-width="2"/>
+    <rect x="40" y="128" width="304" height="284" rx="14" fill="#172c3a"/>
+    <g text-anchor="middle">
+      <text x="192" y="176" fill="#8ee9d4" font-size="23">QCCOM · HEX</text>
+      <text x="192" y="255" font-weight="bold" font-size="76">FF</text>
+      <text x="192" y="301" fill="#b9cddb" font-size="26">1111 1111</text>
+      <path d="M70 327H314" stroke="#426173" stroke-width="2"/>
+      <text x="192" y="379" font-size="25"><tspan fill="#b9cddb">u8 255</tspan><tspan fill="#93aebe"> / </tspan><tspan fill="#8ee9d4">i8 −1</tspan></text>
+    </g>
+    <g fill="none" stroke-width="3" stroke="#7cb3bd" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M344 270H445M392 270V165H445M392 270V375H445"/>
+      <path d="M437 157L445 165L437 173M437 262L445 270L437 278M437 367L445 375L437 383"/>
+    </g>
+    <circle cx="392" cy="270" r="6" fill="#8ee9d4"/>
+    <rect x="463" y="122" width="577" height="86" rx="12" fill="#123d3b"/>
+    <rect x="463" y="227" width="577" height="86" rx="12" fill="#433327"/>
+    <rect x="463" y="332" width="577" height="86" rx="12" fill="#172c3a"/>
+    <g font-size="26">
+      <text x="490" y="174">rxpk.lsnr</text>
+      <text x="490" y="279">SNR · i8 / 4</text>
+      <text x="490" y="384">RSSI · Δ</text>
+    </g>
+    <g font-size="36" font-weight="bold" text-anchor="end">
+      <text x="1010" y="177" fill="#8ee9d4">−1</text>
+      <text x="1010" y="282" fill="#ffcc91">−0.25 dB</text>
+      <text x="1010" y="387">0</text>
+    </g>
+  </g>
+</svg>

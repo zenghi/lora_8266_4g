@@ -13,6 +13,8 @@
 
 [用 QCCOM 核对 QC1278 上行时间戳回绕](soft/WIFI_4G_LORA_8266/rxpk-tmst.zh-CN.md) · [Measure QC1278 uplink gaps across counter wraps](soft/WIFI_4G_LORA_8266/rxpk-tmst.en.md)
 
+[用 QCCOM 筛选 QC1278 日志并换算信噪比](soft/WIFI_4G_LORA_8266/rxpk-snr.zh-CN.md) · [Filter QC1278 logs and decode SNR with QCCOM](soft/WIFI_4G_LORA_8266/rxpk-snr.en.md)
+
 # License
 The source files of the gateway sketch in this repository is made available under the MIT
 license. The libraries included in this repository are included for convenience only and all have their own license, 

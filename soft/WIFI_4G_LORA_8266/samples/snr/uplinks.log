@@ -1,0 +1,10 @@
+{"rxpk":[{"tmst":1000000,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":0,"rssi":-96,"size":1,"data":"QQ=="}]}
+{"rxpk":[{"tmst":2000000,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":-1,"rssi":-96,"size":1,"data":"QQ=="}]}
+{"rxpk":[{"tmst":3000000,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":-3,"rssi":-96,"size":1,"data":"QQ=="}]}
+{"rxpk":[{"tmst":4000000,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":-4,"rssi":-97,"size":1,"data":"QQ=="}]}
+{"rxpk":[{"tmst":5000000,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":-8,"rssi":-98,"size":1,"data":"QQ=="}]}
+{"rxpk":[{"tmst":6000000,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":4,"rssi":-96,"size":1,"data":"QQ=="}]}
+{"rxpk":[{"tmst":7000000,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":127,"rssi":-96,"size":1,"data":"QQ=="}]}
+{"rxpk":[{"tmst":8000000,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":-128,"rssi":-128,"size":1,"data":"QQ=="}]}
+{"rxpk":[{"tmst":9000000,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":-10,"rssi":-98,"size":1,"data":"QQ=="}]}
+{"rxpk":[{"tmst":10000000,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":-12,"rssi":-99,"size":1,"data":"QQ=="}]}
