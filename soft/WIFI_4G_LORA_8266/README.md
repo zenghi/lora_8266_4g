@@ -13,6 +13,8 @@
 
 [用 QCCOM 筛选 QC1278 日志并换算信噪比](rxpk-snr.zh-CN.md) · [Filter QC1278 logs and decode SNR with QCCOM](rxpk-snr.en.md)
 
+[用 QCCOM 对比实时接收与打开文件时的 ADDR= 计数](addr-lines.zh-CN.md) · [Compare live and saved QC1278 log counts](addr-lines.en.md)
+
 # License
 
 The source files of the gateway sketch in this repository is made available under the MIT
