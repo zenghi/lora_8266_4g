@@ -65,4 +65,6 @@ This QC1278 revision [reads the payload and radio parameters](https://github.com
 
 The result measures the counter change between software samples. It cannot establish UTC, the spacing of packets on air or network latency. The 1 ms gap is a synthetic arithmetic example. Checks used a simulated clock, gateway packet construction and QCCOM conversion functions on Linux. They did not involve complete firmware, the desktop client or radio hardware.
 
+[Six hits for stat, three reports. Can a report date an uplink?](stat.en.md)
+
 [HEX and text exercise](https://www.zenghi.com/qccom-guides/serial/en/xcom/#example) · [Big-endian padding for a frequency word](rxpk-frequency.en.md) · [Uplink acknowledgments](ackr.en.md)

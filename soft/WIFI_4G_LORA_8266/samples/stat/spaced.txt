@@ -1,0 +1,6 @@
+{"rxpk":[{"tmst":125000,"chan":0,"rfch":0,"freq":478.100000,"stat": 1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":3,"rssi":-96,"size":3,"data":"QUJD"}]}
+{"stat": {"time":"2026-12-31 23:59:59 CET","lati":26.5639,"long":118.2120,"alti":0,"rxnb":1,"rxok":1,"rxfw":1,"ackr":0.0,"dwnb":0,"txnb":0}}
+{"rxpk":[{"tmst":125000,"chan":0,"rfch":0,"freq":478.100000,"stat": 1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":3,"rssi":-96,"size":3,"data":"QUJD"}]}
+{"stat": {"time":"2027-01-01 00:00:00 CET","lati":26.5639,"long":118.2120,"alti":0,"rxnb":1,"rxok":1,"rxfw":1,"ackr":0.0,"dwnb":0,"txnb":0}}
+{"rxpk":[{"tmst":875000,"chan":0,"rfch":0,"freq":478.100000,"stat": 1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":3,"rssi":-96,"size":3,"data":"QUJD"}]}
+{"stat": {"time":"2027-01-01 00:00:00 CET","lati":26.5639,"long":118.2120,"alti":0,"rxnb":1,"rxok":1,"rxfw":1,"ackr":0.0,"dwnb":0,"txnb":0}}

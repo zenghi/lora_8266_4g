@@ -65,4 +65,6 @@ long.jsonl steps=2 wraps=2 total_us=4294968296
 
 这里计算的是两次软件取样之间的计数差。无法据此推算 UTC、空中包间隔或网络延迟。1 毫秒是刻意选取的算术例子。验证在 Linux 上使用了模拟时钟、网关打包函数和 QCCOM 数值转换函数，未运行完整固件、桌面客户端或射频硬件。
 
+[六处 stat，三份报告。能用报告时间给上行包补日期吗？](stat.zh-CN.md)
+
 [官网 HEX 与文本练习](https://www.zenghi.com/qccom-guides/serial/xcom/#example) · [对照频率字的大端补零](rxpk-frequency.zh-CN.md) · [上行确认率](ackr.zh-CN.md)
