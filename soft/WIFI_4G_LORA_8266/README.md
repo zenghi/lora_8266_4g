@@ -9,6 +9,8 @@
 
 [用 QCCOM 核对 QC1278 接收频率与上报值](rxpk-frequency.zh-CN.md) · [Trace the QC1278 uplink frequency](rxpk-frequency.en.md)
 
+[用 QCCOM 核对 QC1278 上行时间戳回绕](rxpk-tmst.zh-CN.md) · [Measure QC1278 uplink gaps across counter wraps](rxpk-tmst.en.md)
+
 # License
 
 The source files of the gateway sketch in this repository is made available under the MIT

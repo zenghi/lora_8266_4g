@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="480" viewBox="0 0 1160 480">
+  <title>QC1278 uplink timestamps with identical endpoints</title>
+  <desc>One step from 4294967040 to 744 takes 1000 microseconds. With a reading of 2147483648 in between, the two bounded steps take 4294968296 microseconds in total. The bottom row shows the full eight-byte little-endian sum.</desc>
+  <rect width="1160" height="480" rx="20" fill="#091722"/>
+  <g font-family="DejaVu Sans Mono,monospace" font-size="24" fill="#c0d3e1">
+    <text x="43" y="53">rxpk[0].tmst</text>
+    <text x="1114" y="53" text-anchor="end">0 ≤ Δ ≤ 2 160 000 000 µs</text>
+    <path d="M43 78H1117 M43 321H1117" stroke="#365066" stroke-width="2"/>
+    <path d="M72 122H660 M72 235H660" fill="none" stroke="#7093a7" stroke-width="3"/>
+    <path d="M651 113l12 9-12 9M651 226l12 9-12 9" fill="none" stroke="#7093a7" stroke-width="3.5"/>
+    <g fill="#7ae7cd" stroke="#091722" stroke-width="6">
+      <circle cx="72" cy="122" r="14"/><circle cx="680" cy="122" r="14"/>
+      <circle cx="72" cy="235" r="14"/><circle cx="680" cy="235" r="14"/>
+      <circle cx="376" cy="235" r="14" fill="#ffcc80"/>
+    </g>
+    <g text-anchor="middle" font-size="22" fill="#c5d8e8">
+      <rect x="285" y="96" width="183" height="47" rx="10" fill="#173343"/>
+      <text x="376" y="128">+1000</text>
+      <rect x="126" y="212" width="196" height="46" rx="10" fill="#173343"/>
+      <text x="224" y="243">+2147483904</text>
+      <rect x="430" y="212" width="196" height="46" rx="10" fill="#173343"/>
+      <text x="528" y="243">+2147484392</text>
+    </g>
+    <g fill="#f3f7ff" font-size="26">
+      <text x="43" y="173">4294967040</text><text x="680" y="173" text-anchor="middle">744</text>
+      <text x="43" y="287">4294967040</text><text x="680" y="287" text-anchor="middle">744</text>
+      <text x="376" y="287" text-anchor="middle" fill="#ffcc80">2147483648</text>
+    </g>
+    <g text-anchor="end" font-weight="bold" font-size="32">
+      <text x="1114" y="145" fill="#7ae7cd">1000 µs</text>
+      <text x="1114" y="258" fill="#ffcc80">4294968296 µs</text>
+    </g>
+    <rect x="43" y="349" width="282" height="58" rx="10" fill="#123e3d"/>
+    <rect x="338" y="349" width="282" height="58" rx="10" fill="#423327"/>
+    <g font-size="31" text-anchor="middle">
+      <text x="184" y="389" fill="#7ae7cd">E8 03 00 00</text>
+      <text x="479" y="389" fill="#ffcc80">01 00 00 00</text>
+    </g>
+    <text x="43" y="448" font-size="22">Little-endian</text>
+    <text x="1114" y="377" text-anchor="end" fill="#7ae7cd">u32 = 1000</text>
+    <text x="1114" y="431" text-anchor="end" fill="#ffcc80">u64 = 4294968296</text>
+  </g>
+</svg>

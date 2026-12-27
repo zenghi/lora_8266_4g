@@ -1,0 +1,3 @@
+{"rxpk":[{"tmst":4294967040,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":5,"rssi":-65,"size":1,"data":"QQ=="}]}
+{"rxpk":[{"tmst":2147483648,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":5,"rssi":-65,"size":1,"data":"QQ=="}]}
+{"rxpk":[{"tmst":744,"chan":0,"rfch":0,"freq":478.100000,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","lsnr":5,"rssi":-65,"size":1,"data":"QQ=="}]}
