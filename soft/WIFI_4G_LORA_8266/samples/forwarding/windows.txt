@@ -1,0 +1,15 @@
+window=1 event=1 code=A local_complete
+window=1 event=2 code=A local_complete
+window=1 event=3 code=A local_complete
+window=1 event=4 code=A local_complete
+window=1 stat rxnb=4 rxok=4 rxfw=4
+window=2 event=1 code=B SEND error!!!
+window=2 event=2 code=B SEND error!!!
+window=2 event=3 code=B SEND error!!!
+window=2 event=4 code=B SEND error!!!
+window=2 stat rxnb=4 rxok=4 rxfw=4
+window=3 event=1 code=A local_complete
+window=3 event=2 code=B SEND error!!!
+window=3 event=3 code=H RX HEADER err + NULL
+window=3 event=4 code=Z NULL
+window=3 stat rxnb=4 rxok=2 rxfw=4

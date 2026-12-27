@@ -4,6 +4,8 @@
 
 The [nine-line synthetic log](samples/ackr/ack-window.txt) contains four `PUSH_DATA` datagrams. Three have a matching `PUSH_ACK`. **The uplink acknowledgment rate in this window is 75%.** In gateway revision `37874d2`, the value written to `stat.ackr` counts `PULL_ACK` messages processed since the last reset. The same nine lines can yield either `1.0` or `0.0` in the model, depending on which reader runs first.
 
+[When rxfw is 4, how many packets reached the server?](forwarding.en.md)
+
 ![Three of four uplinks match. One PULL_ACK increments the counter. The report sees 1.0 if it reads first or 0.0 if the watchdog clears the counter first.](samples/ackr/ackr.svg)
 
 ## Find the missing reply in QCCOM

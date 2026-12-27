@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1140" height="432" viewBox="0 0 1140 432" role="img" aria-labelledby="title description">
+  <title id="title">QC1278 · Two different outcomes with identical status counters</title>
+  <desc id="description">All four local UDP calls succeed in the first example. All four fail at beginPacket in the second. Both subsequent status reports contain 4, 4, 4.</desc>
+  <defs>
+    <g id="ok"><rect width="62" height="62" x="-31" y="-31" rx="12" fill="#143e3c"/><path d="M-13 0l9 10 18-21" fill="none" stroke="#88f0ca" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="bad"><rect width="62" height="62" x="-31" y="-31" rx="12" fill="#422c28"/><path d="M-11 -11L11 11M11 -11L-11 11" stroke="#ffab89" stroke-linecap="round" stroke-width="5"/></g>
+  </defs>
+  <rect width="1140" height="432" fill="#0b1620" rx="20"/>
+  <g font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="24" fill="#b4c6d5">
+    <text x="44" y="59" fill="#89eacd" font-weight="bold">QC1278  /  Wi-Fi</text>
+    <text x="1096" y="59" text-anchor="end">4 events per window</text>
+    <path d="M44 89H1096M44 276H1096M730 116V384" stroke="#324754" stroke-width="2"/>
+    <text x="44" y="143">Window</text><text x="222" y="143">Local UDP</text>
+    <g text-anchor="middle">
+      <text x="637" y="143">Complete</text><text x="812" y="143">rxnb</text><text x="924" y="143">rxok</text><text x="1036" y="143">rxfw</text>
+      <g font-size="40" fill="#f4f8fc" font-weight="bold">
+        <text x="812" y="230">4</text><text x="924" y="230">4</text><text x="1036" y="230">4</text>
+        <text x="812" y="354">4</text><text x="924" y="354">4</text><text x="1036" y="354">4</text>
+        <text x="637" y="230" fill="#88f0ca">4</text><text x="637" y="354" fill="#ffab89">0</text>
+      </g>
+    </g>
+    <g font-size="34" font-weight="bold">
+      <text x="44" y="228" fill="#88f0ca">AAAA</text><text x="44" y="352" fill="#ffab89">BBBB</text>
+    </g>
+    <g transform="translate(254 216)"><use xlink:href="#ok"/><use xlink:href="#ok" x="80"/><use xlink:href="#ok" x="160"/><use xlink:href="#ok" x="240"/></g>
+    <g transform="translate(254 340)"><use xlink:href="#bad"/><use xlink:href="#bad" x="80"/><use xlink:href="#bad" x="160"/><use xlink:href="#bad" x="240"/></g>
+  </g>
+</svg>
